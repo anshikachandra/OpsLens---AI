@@ -1,0 +1,7 @@
+Task,Model,Accuracy,Precision,Recall,F1-score
+Category,Logistic Regression,1.0,1.0,1.0,1.0
+Category,Random Forest,1.0,1.0,1.0,1.0
+Category,Linear SVM,1.0,1.0,1.0,1.0
+Priority,Logistic Regression,1.0,1.0,1.0,1.0
+Priority,Random Forest,1.0,1.0,1.0,1.0
+Priority,Linear SVM,1.0,1.0,1.0,1.0
